@@ -96,9 +96,9 @@ const HabitDetailModal = ({ visible, category, onClose }) => {
       ...theme.shadows.sm,
     },
     habitIcon: {
-      width: 40,
-      height: 40,
-      borderRadius: 20,
+      width: 38,
+      height: 38,
+      borderRadius: 18,
       alignItems: 'center',
       justifyContent: 'center',
       marginRight: theme.spacing.md,
@@ -107,13 +107,13 @@ const HabitDetailModal = ({ visible, category, onClose }) => {
       flex: 1,
     },
     habitTitle: {
-      fontSize: 16,
+      fontSize: 14,
       fontWeight: '600',
       color: theme.colors.text,
       marginBottom: 2,
     },
     habitDescription: {
-      fontSize: 14,
+      fontSize: 12,
       color: theme.colors.textSecondary,
     },
     addButton: {
@@ -125,7 +125,7 @@ const HabitDetailModal = ({ visible, category, onClose }) => {
     },
     addButtonText: {
       color: 'white',
-      fontSize: 16,
+      fontSize: 14,
       fontWeight: '600',
     },
     emptyState: {
@@ -134,7 +134,7 @@ const HabitDetailModal = ({ visible, category, onClose }) => {
       paddingVertical: theme.spacing.xl,
     },
     emptyText: {
-      fontSize: 16,
+      fontSize: 14,
       color: theme.colors.textSecondary,
       textAlign: 'center',
     },

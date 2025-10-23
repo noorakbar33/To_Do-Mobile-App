@@ -17,9 +17,9 @@ const HabitCategoryCard = ({ category, habitCount, onPress }) => {
       ...theme.shadows.sm,
     },
     iconContainer: {
-      width: 48,
-      height: 48,
-      borderRadius: 24,
+      width: 44,
+      height: 44,
+      borderRadius: 22,
       backgroundColor: category.color,
       alignItems: 'center',
       justifyContent: 'center',
